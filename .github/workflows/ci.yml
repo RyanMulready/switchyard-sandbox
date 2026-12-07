@@ -1,9 +1,8 @@
 name: ci
-on:
-  pull_request:
+on: [pull_request]
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sleep 60 && grep -q line app.txt
+      - run: sleep 45 && test ! -f FAIL && grep -q line app.txt

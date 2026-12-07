@@ -6,4 +6,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sleep 60 && grep -q line app.txt
+      - run: sleep 60 && grep -q row app.txt
